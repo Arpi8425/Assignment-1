@@ -5,9 +5,9 @@ public class EmployeeOnboardingSystem {
 
     public static void main(String[] args) {
         // 1. Employee Profile Setup
-        String name = "Priya Mehra";
+        String name = "Arpita Katkam";
         int age = 22;
-        String city = "Pune";
+        String city = "Bandra";
         float joiningPercentage = 86.7f;
         char performanceGrade;
 
